@@ -1,0 +1,5 @@
+{
+  "name": "Cuba Currency Calc",
+  "description": "Una calculadora inteligente y rápida para convertir entre EUR, USD, MLC y CUP, con análisis de tendencias impulsado por IA.",
+  "requestFramePermissions": []
+}
